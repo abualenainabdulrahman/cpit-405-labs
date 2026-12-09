@@ -1,0 +1,84 @@
+{
+  "info": {
+    "name": "CPIT 405 lab requests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Lab 1",
+      "item": [
+        {
+          "name": "GET httpbin",
+          "request": {
+            "method": "GET",
+            "url": "https://httpbin.org/get"
+          }
+        },
+        {
+          "name": "POST JSON to httpbin",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"course\": \"CPIT 405\"\n}"
+            },
+            "url": "https://httpbin.org/post"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lab 7",
+      "item": [
+        {
+          "name": "Unsplash photo search",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Client-ID {{unsplash_access_key}}"
+              }
+            ],
+            "url": "https://api.unsplash.com/search/photos?query=Jeddah"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lab 9",
+      "item": [
+        {
+          "name": "Search for pasta",
+          "request": {
+            "method": "GET",
+            "url": "https://api.spoonacular.com/recipes/complexSearch?apiKey={{spoonacular_api_key}}&query=pasta"
+          }
+        },
+        {
+          "name": "Get recipe details",
+          "request": {
+            "method": "GET",
+            "url": "https://api.spoonacular.com/recipes/716429/information?apiKey={{spoonacular_api_key}}"
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "unsplash_access_key",
+      "value": ""
+    },
+    {
+      "key": "spoonacular_api_key",
+      "value": ""
+    }
+  ]
+}

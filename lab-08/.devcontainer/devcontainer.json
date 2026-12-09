@@ -1,0 +1,7 @@
+{
+  "name": "CPIT 405 Lab 08",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [
+    5173
+  ]
+}

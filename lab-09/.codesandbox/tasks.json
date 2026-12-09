@@ -1,0 +1,18 @@
+{
+    "setupTasks":  [
+                       {
+                           "name":  "Install dependencies",
+                           "command":  "npm ci \u0026\u0026 npm run build"
+                       }
+                   ],
+    "tasks":  {
+                  "dev":  {
+                              "name":  "Start lab",
+                              "command":  "npm start",
+                              "runAtStart":  true,
+                              "preview":  {
+                                              "port":  5173
+                                          }
+                          }
+              }
+}
